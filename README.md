@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Jackie Cahalane
 
-<!--
-**jcahala/jcahala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PMP-certified project manager specializing in financial content operations.
+I work with investment managers, RIAs, and financial services firms where
+content volume is growing faster than the process supporting it.
 
-Here are some ideas to get you started:
+Twelve years at Boeing taught me that complex, high-stakes environments
+don't fail because of bad ideas — they fail because of broken handoffs,
+unclear ownership, and processes that weren't built to scale.
+I brought that thinking to financial content.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I use code the way some people use a whiteboard: to map a problem before committing to it.
+
+---
+
+### Current project
+
+**[fin-story-gen](https://github.com/jcahala/fin-story-gen)** — A prototype exploring
+a deterministic preparation layer for first-pass stock stories.
+The goal: automate research intake so writers spend more time on analysis,
+less on setup.
+
+---
+
+📎 [LinkedIn](https://www.linkedin.com/in/jcahalane/) · 🌐 [Purcell Communications](https://purcellcom.com)

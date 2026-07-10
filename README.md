@@ -15,7 +15,7 @@ I use code the way some people use a whiteboard: to map a problem before committ
 
 ### Current project
 
-**[fin-story-gen](https://github.com/jcahala/fin-story-gen)** — A prototype exploring
+**Automated Narrative Factory (https://github.com/jcahala/fin-story-gen)** — A prototype exploring
 a deterministic preparation layer for first-pass stock stories.
 The goal: automate research intake so writers spend more time on analysis,
 less on setup.
